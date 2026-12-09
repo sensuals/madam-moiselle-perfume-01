@@ -1,18 +1,21 @@
 # SPDX-License-Identifier: MIT
-"""Madam Moiselle inspired-by DIY perfume recipe (v0 placeholder).
+"""Madam Moiselle inspired-by DIY perfume recipe.
 
-Writes one deterministic recipe text to /output/entry.txt.
-The coordinator will revise ENTRY with the locked candidate before submit.
-Standard library only; no network.
+Writes one deterministic recipe text to /output/entry.txt: an original
+inspired-by recreation from the public notes, with integer drops per
+note (heart-led, rose-dominant, patchouli restrained), perfumer
+alcohol to 10ml, three weeks of dark maceration with daily shaking,
+and patch-test / eyes / fire safety notes. Standard library only;
+no network.
 """
 import os
 
 ENTRY = (
-    "Madam Moiselle inspired-by: in 30ml alcohol mix "
-    "orange/mandarin/bergamot/orange blossom 6/5/4/3 drops; "
-    "Turkish rose/jasmine/ylang ylang/mimosa 6/4/2/2; "
-    "patchouli/white musk/vanilla/vetiver/tonka/opoponax 3/4/3/1/2/1. "
-    "Macerate 14d dark. Patch test; avoid flame, eyes."
+    "Madam Moiselle inspired-by drops: orange 3,mandarin 2,bergamot 2,"
+    "orange blossom 1; Turkish rose 7,jasmine 5,ylang ylang 3,mimosa 3; "
+    "patchouli 2,white musk 3,vanilla 2,vetiver 1,tonka 1,opoponax 1. "
+    "Perfumer alcohol to 10ml;macerate 3w dark,shake daily. "
+    "Patch test; avoid eyes/fire."
 )
 
 
