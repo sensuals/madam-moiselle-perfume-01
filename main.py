@@ -2,21 +2,21 @@
 """Madam Moiselle inspired-by DIY perfume recipe.
 
 Writes one deterministic recipe text to /output/entry.txt: an original
-inspired recreation from the public notes, integer drops per note
-in mixing order (base, then heart, sealed seven days; top last with
-FCF bergamot into 96% ethanol to 10ml at 18%, dark two weeks, shaken
-and filtered), heart-led with rose dominant and patchouli restrained,
-with 24h patch-test and eyes / broken skin / flame / kids / sun safety
+inspired recreation from the public notes as oil percentages (top
+citrus, heart Turkish rose-led, base patchouli-forward), 2ml oils in
+8ml 96% alcohol for a 10ml EDP, macerated dark four weeks with daily
+shaking and filtering, with 24h patch-test, flammable and sun safety
 notes. Standard library only; no network.
 """
 import os
 
 ENTRY = (
-    "Madam Moiselle inspired drops—B:patchouli2 white musk3 "
-    "vanilla2 vetiver1 tonka1 opoponax1;H:Turkish rose7 jasmine5 "
-    "ylang ylang3 mimosa3;seal7d.T:orange3 mandarin2 FCF bergamot2 "
-    "orange blossom1+96%ethanol=10ml,18%;dark2w,shake,filter."
-    "Patch-test24h;no eyes/brokenskin/flame/kids/sun"
+    "Madam Moiselle 10ml EDP: 2ml oils+8ml 96% alcohol. "
+    "Oils%: orange12 mandarin8 FCF bergamot6 orange blossom4; "
+    "Turkish rose18 jasmine10 ylang ylang8 mimosa6; "
+    "patchouli10 white musk8 vanilla5 vetiver2 tonka2 opoponax1. "
+    "Dark 4wk, shake daily, filter. "
+    "Patch-test24h; flammable, no sun."
 )
 
 
